@@ -1,0 +1,13 @@
+# SolPDF for Android: downloads
+
+PDF reader, editor, scanner and e-sign app. No ads, no accounts. Android 8.0 or later.
+
+Download the newest APK from the table below. From version 2.13.0 the app can update itself: **Settings > Check for updates now**.
+
+These are **test builds**, signed with a test key. A future Google Play version will use a different key, so you will need to uninstall the test build before installing it.
+
+Versions 2.8.0 to 2.9.0 were signed with an earlier key. Uninstall them before installing a newer version.
+
+| Version | Download | SHA-256 |
+|---|---|---|
+| 2.8.0 | [APK](https://github.com/kdinesh1/solpdf-android-releases/raw/main/apk/SolPDF-v2.8.0-c20800-release-TESTSIGNED.apk) | `5eadf1aef1d3b15d9ddd4a04da183c392140429b6fe7c6295e6796aa78140224` |

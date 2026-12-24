@@ -1,0 +1,1 @@
+- Clean (shadow-removal) scan filter, insert today's date, OOM protection + 1-minute autosave, accessibility labels, unit tests, Play release tooling

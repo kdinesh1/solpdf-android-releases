@@ -1,0 +1,10 @@
+{
+  "versionCode": 20800,
+  "versionName": "2.8.0",
+  "url": "https://raw.githubusercontent.com/kdinesh1/solpdf-android-releases/main/apk/SolPDF-v2.8.0-c20800-release-TESTSIGNED.apk",
+  "sha256": "5eadf1aef1d3b15d9ddd4a04da183c392140429b6fe7c6295e6796aa78140224",
+  "size": 32788718,
+  "minSdk": 26,
+  "certSha256": "07ab6b17a6ebef299bd67a427a923f4026b9663c4a1e8db595e22aeac27f770e",
+  "notes": "• Clean (shadow-removal) scan filter, insert today's date, OOM protection + 1-minute autosave, accessibility labels, unit tests, Play release tooling"
+}
