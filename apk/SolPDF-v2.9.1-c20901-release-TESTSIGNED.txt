@@ -1,0 +1,2 @@
+- Simplified overflow menu: 11 top-level rows with icons, submenus for View / Pages / Tools / Save-print-export; icons on long-press menu
+- Test-signed release APK now built by release.sh on every build
