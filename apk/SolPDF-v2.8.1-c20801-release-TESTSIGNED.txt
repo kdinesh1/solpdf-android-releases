@@ -1,0 +1,1 @@
+- Corrected privacy wording: ML Kit pulls in INTERNET permission; docs and in-app text now say so
