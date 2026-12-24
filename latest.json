@@ -1,10 +1,10 @@
 {
-  "versionCode": 20901,
-  "versionName": "2.9.1",
-  "url": "https://raw.githubusercontent.com/kdinesh1/solpdf-android-releases/main/apk/SolPDF-v2.9.1-c20901-release-TESTSIGNED.apk",
-  "sha256": "10cab4e53ab3f93bc9532ddbb085bc10837e9cc99664493971a7d48b1ce18623",
-  "size": 16202046,
+  "versionCode": 21000,
+  "versionName": "2.10.0",
+  "url": "https://raw.githubusercontent.com/kdinesh1/solpdf-android-releases/main/apk/SolPDF-v2.10.0-c21000-release-TESTSIGNED.apk",
+  "sha256": "a9131de8c15d75a9b0e45918a861145e1d43842c1affa975f8d91da2bc094c18",
+  "size": 16222582,
   "minSdk": 26,
   "certSha256": "54f58c094e415107ec95868a16601feef840504e72e68d1ecd472c8097a8b50d",
-  "notes": "• Simplified overflow menu: 11 top-level rows with icons, submenus for View / Pages / Tools / Save-print-export; icons on long-press menu\n• Test-signed release APK now built by release.sh on every build"
+  "notes": "• Home redesign (thumbnails, starred, grid/list, search, tool chips); edit toolbar tabs; two-page and cover layouts; create fillable form fields; compare two PDFs (offline text diff); launcher shortcuts; background OCR with notification; lazy page sizes for long PDFs; neighbour pre-render; baseline profile"
 }

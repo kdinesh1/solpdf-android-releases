@@ -1,0 +1,1 @@
+- Home redesign (thumbnails, starred, grid/list, search, tool chips); edit toolbar tabs; two-page and cover layouts; create fillable form fields; compare two PDFs (offline text diff); launcher shortcuts; background OCR with notification; lazy page sizes for long PDFs; neighbour pre-render; baseline profile
