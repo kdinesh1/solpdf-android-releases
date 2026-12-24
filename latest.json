@@ -1,10 +1,10 @@
 {
-  "versionCode": 21100,
-  "versionName": "2.11.0",
-  "url": "https://raw.githubusercontent.com/kdinesh1/solpdf-android-releases/main/apk/SolPDF-v2.11.0-c21100-release-TESTSIGNED.apk",
-  "sha256": "0acd609c08332b1b2838179d67e5a3a6e66d0b5b96a736725c4856fed39ae44c",
+  "versionCode": 21200,
+  "versionName": "2.12.0",
+  "url": "https://raw.githubusercontent.com/kdinesh1/solpdf-android-releases/main/apk/SolPDF-v2.12.0-c21200-release-TESTSIGNED.apk",
+  "sha256": "b4734ec48fb0cc1bb9110e23886d671f10c63c9dab3a2d970371381bd2c4eded",
   "size": 16222582,
   "minSdk": 26,
   "certSha256": "54f58c094e415107ec95868a16601feef840504e72e68d1ecd472c8097a8b50d",
-  "notes": "• Edit existing text: new \"Edit text\" tool (tap a line, edit it prefilled at matching size); Replace now prefills the original text"
+  "notes": "• Watermark, page numbers, header/footer; export text to Word/TXT; scanner auto-capture, ID-card mode (2 per sheet), apply filter to all pages"
 }

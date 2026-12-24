@@ -1,0 +1,1 @@
+- Watermark, page numbers, header/footer; export text to Word/TXT; scanner auto-capture, ID-card mode (2 per sheet), apply filter to all pages
