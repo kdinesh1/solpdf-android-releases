@@ -1,10 +1,10 @@
 {
-  "versionCode": 21000,
-  "versionName": "2.10.0",
-  "url": "https://raw.githubusercontent.com/kdinesh1/solpdf-android-releases/main/apk/SolPDF-v2.10.0-c21000-release-TESTSIGNED.apk",
-  "sha256": "a9131de8c15d75a9b0e45918a861145e1d43842c1affa975f8d91da2bc094c18",
+  "versionCode": 21100,
+  "versionName": "2.11.0",
+  "url": "https://raw.githubusercontent.com/kdinesh1/solpdf-android-releases/main/apk/SolPDF-v2.11.0-c21100-release-TESTSIGNED.apk",
+  "sha256": "0acd609c08332b1b2838179d67e5a3a6e66d0b5b96a736725c4856fed39ae44c",
   "size": 16222582,
   "minSdk": 26,
   "certSha256": "54f58c094e415107ec95868a16601feef840504e72e68d1ecd472c8097a8b50d",
-  "notes": "• Home redesign (thumbnails, starred, grid/list, search, tool chips); edit toolbar tabs; two-page and cover layouts; create fillable form fields; compare two PDFs (offline text diff); launcher shortcuts; background OCR with notification; lazy page sizes for long PDFs; neighbour pre-render; baseline profile"
+  "notes": "• Edit existing text: new \"Edit text\" tool (tap a line, edit it prefilled at matching size); Replace now prefills the original text"
 }

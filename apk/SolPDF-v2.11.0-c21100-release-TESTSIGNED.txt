@@ -1,0 +1,1 @@
+- Edit existing text: new "Edit text" tool (tap a line, edit it prefilled at matching size); Replace now prefills the original text
