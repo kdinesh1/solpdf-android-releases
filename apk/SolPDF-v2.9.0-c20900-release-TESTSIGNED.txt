@@ -1,0 +1,1 @@
+- Removed Google scanner; APK 33->16 MB (phones-only ABIs, dropped unused PQC data); faster open (parallel), shared thumbnail + save helpers, dead code removed; safer save (recovery copy), autosave skips unchanged, single-pass text for AI summary

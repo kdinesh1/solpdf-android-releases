@@ -10,5 +10,6 @@ Versions 2.8.0 to 2.9.0 were signed with an earlier key. Uninstall them before i
 
 | Version | Download | SHA-256 |
 |---|---|---|
+| 2.9.0 | [APK](https://github.com/kdinesh1/solpdf-android-releases/raw/main/apk/SolPDF-v2.9.0-c20900-release-TESTSIGNED.apk) | `1641490f19dc66e419b6d7755f4e01988f357a7c259ad6b44ada9e5ec2089c06` |
 | 2.8.1 | [APK](https://github.com/kdinesh1/solpdf-android-releases/raw/main/apk/SolPDF-v2.8.1-c20801-release-TESTSIGNED.apk) | `29b5ad64c83796a807eef76ccf0cbeedf190b3c746c160b1f901f28a31dfad0b` |
 | 2.8.0 | [APK](https://github.com/kdinesh1/solpdf-android-releases/raw/main/apk/SolPDF-v2.8.0-c20800-release-TESTSIGNED.apk) | `5eadf1aef1d3b15d9ddd4a04da183c392140429b6fe7c6295e6796aa78140224` |
