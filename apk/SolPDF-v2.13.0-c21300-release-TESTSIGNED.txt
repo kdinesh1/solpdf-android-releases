@@ -1,0 +1,1 @@
+- In-app updates from GitHub: check from Settings, or automatically once a day if you turn it on. Every download is checked before Android asks you to install it
