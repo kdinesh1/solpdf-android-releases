@@ -1,10 +1,10 @@
 {
-  "versionCode": 21300,
-  "versionName": "2.13.0",
-  "url": "https://raw.githubusercontent.com/kdinesh1/solpdf-android-releases/main/apk/SolPDF-v2.13.0-c21300-release-TESTSIGNED.apk",
-  "sha256": "e9f6c42c139ad36fffaf7fbca64ec9ee05749d3262a3735a051b301d1d6943ce",
+  "versionCode": 21301,
+  "versionName": "2.13.1",
+  "url": "https://raw.githubusercontent.com/kdinesh1/solpdf-android-releases/main/apk/SolPDF-v2.13.1-c21301-release-TESTSIGNED.apk",
+  "sha256": "dc4088e7f5947fc611638bb82ab87568765109eec91aaad282bdde80980e697a",
   "size": 16238966,
   "minSdk": 26,
   "certSha256": "54f58c094e415107ec95868a16601feef840504e72e68d1ecd472c8097a8b50d",
-  "notes": "• In-app updates from GitHub: check from Settings, or automatically once a day if you turn it on. Every download is checked before Android asks you to install it"
+  "notes": "• Test release to try the in-app updater. No other changes from 2.13.0"
 }
