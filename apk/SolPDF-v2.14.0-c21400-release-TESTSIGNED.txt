@@ -1,0 +1,1 @@
+- Gets SolPDF ready for its new, private signing key. Install this version first, then the next update moves you to the new key

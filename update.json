@@ -1,0 +1,12 @@
+{
+  "versionCode": 21400,
+  "versionName": "2.14.0",
+  "url": "https://raw.githubusercontent.com/kdinesh1/solpdf-android-releases/main/apk/SolPDF-v2.14.0-c21400-release-TESTSIGNED.apk",
+  "sha256": "82bad3a1ac65035f7972049e6066291f4576e75510be7b419dc96f4301aad37b",
+  "size": 16238970,
+  "minSdk": 26,
+  "certs": [
+    "54f58c094e415107ec95868a16601feef840504e72e68d1ecd472c8097a8b50d"
+  ],
+  "notes": "• Gets SolPDF ready for its new, private signing key. Install this version first, then the next update moves you to the new key"
+}
