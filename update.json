@@ -1,12 +1,13 @@
 {
-  "versionCode": 21400,
-  "versionName": "2.14.0",
-  "url": "https://raw.githubusercontent.com/kdinesh1/solpdf-android-releases/main/apk/SolPDF-v2.14.0-c21400-release-TESTSIGNED.apk",
-  "sha256": "82bad3a1ac65035f7972049e6066291f4576e75510be7b419dc96f4301aad37b",
-  "size": 16238970,
+  "versionCode": 21401,
+  "versionName": "2.14.1",
+  "url": "https://raw.githubusercontent.com/kdinesh1/solpdf-android-releases/main/apk/SolPDF-v2.14.1-c21401-release.apk",
+  "sha256": "500224381fb0e8b531791827568bba2649c5a83b5c352f1ba61f927dea099682",
+  "size": 16243066,
   "minSdk": 26,
   "certs": [
-    "54f58c094e415107ec95868a16601feef840504e72e68d1ecd472c8097a8b50d"
+    "54f58c094e415107ec95868a16601feef840504e72e68d1ecd472c8097a8b50d",
+    "db0f0610ebbd67856361e590f898f73826af99e3396d84158606a687868a62c4"
   ],
-  "notes": "• Gets SolPDF ready for its new, private signing key. Install this version first, then the next update moves you to the new key"
+  "notes": "• Now signed with SolPDF's private release key on Android 13 and later. Installs over your current copy, with your files and settings kept"
 }

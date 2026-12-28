@@ -1,0 +1,1 @@
+- Now signed with SolPDF's private release key on Android 13 and later. Installs over your current copy, with your files and settings kept
